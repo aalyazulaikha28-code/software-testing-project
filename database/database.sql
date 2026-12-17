@@ -1,0 +1,22 @@
+CREATE DATABASE IF NOT EXISTS contact_management;
+
+USE contact_management;
+
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS records (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(20) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    email VARCHAR(50) NOT NULL,
+    state VARCHAR(50) NOT NULL,
+    gender VARCHAR(10) NOT NULL
+);
+ALTER TABLE records
+    ADD COLUMN IF NOT EXISTS plant_type VARCHAR(50),
+    ADD COLUMN IF NOT EXISTS watering_date DATE,
+    ADD COLUMN IF NOT EXISTS location VARCHAR(100);
