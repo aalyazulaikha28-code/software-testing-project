@@ -1,0 +1,51 @@
+.add-record-card {
+    max-width: 680px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 180px;
+    gap: 16px;
+}
+
+.input-invalid {
+    border-color: var(--danger);
+    background-color: #fbe7e7;
+}
+
+.field-error {
+    display: block;
+    min-height: 20px;
+    margin-top: 6px;
+    color: var(--danger);
+    font-size: 13px;
+}
+
+.field-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.char-counter {
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.error-list {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+@media (max-width: 640px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
