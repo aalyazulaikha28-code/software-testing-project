@@ -186,5 +186,5 @@ require __DIR__ . '/includes/header.php';
     </form>
 </section>
 
-<script src="assets/js/add-record-validation.js" defer></script>
+<script src="assets/js/add-record-validation.js?v=3" defer></script>
 <?php require __DIR__ . '/includes/footer.php'; ?>
